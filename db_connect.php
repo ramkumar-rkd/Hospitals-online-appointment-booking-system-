@@ -1,0 +1,17 @@
+<?php
+$servername = "localhost";
+$username = "root"; 
+$password = "shadhi_3106";
+$dbname = "my_project"; 
+
+try {
+    
+    $conn = new PDO("mysql:host=$servername;dbname=$dbname", $username, $password);
+    
+    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    
+    echo ""; 
+} catch(PDOException $e) {
+    echo "Connection failed: " . $e->getMessage();
+}
+?>
